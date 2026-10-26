@@ -1,180 +1,22 @@
 {
   "feed_version": 1,
-  "event": "UFC Fight Night: Buckley vs. Malott",
-  "event_date": "October 17, 2026",
-  "venue": "Rogers Place, Edmonton, Alberta, Canada",
+  "event": "UFC Fight Night: Moicano vs. Nolan",
+  "event_date": "October 31, 2026",
+  "venue": "Meta APEX, Las Vegas, Nevada, United States",
   "tier": "premium",
   "spotlight_image": "/images/hero-fight.jpg",
   "bouts": [
-    {
-      "title": "Joaquin Buckley vs Mike Malott",
-      "items": [
-        {
-          "fight_news": "Buckley's path improves when he can finish an exchange and regain open space before Malott establishes a grip. Malott's best opportunities may come from attaching a clinch to Buckley's committed punches, then forcing a second defensive action. The useful early read is whether Buckley escapes immediately or remains tied up after stopping the first entry."
-        },
-        {
-          "fight_news": "Malott should distinguish between a takedown and a sustainable top position. Chasing a submission before controlling Buckley's hips could give the explosive welterweight a route back to his feet. Conversely, short ground strikes that force Buckley to post may create safer back-taking opportunities than a prolonged squeeze on a defended choke."
-        },
-        {
-          "fight_news": "Rounds four and five remain an important uncertainty for Malott. His recent Burns finish came in round three, so it does not establish a proven 25-minute pace. Repeated failed takedowns and extended submission attempts would increase the cost of his early offense; relaxed clinch work and clean resets would make a later-round fade less convincing."
-        },
-        {
-          "fight_news": "Buckley does not have to match every minute of positional control if he produces the more damaging offense, but isolated bursts may be insufficient against productive grappling. Watch whether Malott turns holds into strikes or credible submission threats. If he only contains Buckley, the fight may remain much closer than cage position suggests."
-        }
-      ]
-    },
-    {
-      "title": "Erin Blanchfield vs Jasmine Jasudavicius",
-      "items": [
-        {
-          "fight_news": "The first completed takedown is less informative than the next scramble. Blanchfield can threaten submissions after the position changes, while Jasudavicius has built considerable success from sustained top control. If Jasudavicius has to disengage to protect her neck or arms, her initial wrestling success may not translate into a lasting advantage."
-        },
-        {
-          "fight_news": "Blanchfield's entries need cover from her striking. Reaching for a clinch from too far away would let Jasudavicius frame, land, and reset before the grappling begins. Closing distance behind combinations could instead force the Canadian to defend the cage approach and the takedown in sequence, reducing her time to establish strong grips."
-        },
-        {
-          "fight_news": "This co-main event offers only three rounds, so a slow opening carries a greater cost than in Blanchfield's previous five-round assignments. A first round spent testing entries without producing effective offense could leave her needing both remaining rounds. An early successful adjustment matters more here than the ability to sustain a long rally."
-        }
-      ]
-    },
-    {
-      "title": "Kyle Nelson vs Cristian Perez Gonzalez",
-      "items": [
-        {
-          "fight_news": "Nelson's accumulated striking rates show more significant strikes absorbed than landed, suggesting that a prolonged exchange-heavy contest is not automatically his safest route. Perez Gonzalez can test that vulnerability by ending combinations with an exit instead of staying for a return trade. Nelson needs his forward movement to produce clean contact or positional gains."
-        },
-        {
-          "fight_news": "Perez Gonzalez's transition to UFC opposition is a reason to keep confidence modest, even if his opening offense looks sharp. Nelson can test him with clinch pressure followed by strikes on the break. The revealing sequence is whether the newcomer restores his stance and guard after physical exchanges, rather than only how fast he starts."
-        }
-      ]
-    },
-    {
-      "title": "Marc-Andre Barriault vs Kyle Daukaus",
-      "items": [
-        {
-          "fight_news": "Barriault's close-range offense creates a specific hazard against Daukaus: leaning forward to continue punching can expose the neck and near arm to a front-headlock attack. Daukaus may not need a clean takedown if he can redirect a clinch into that position. Barriault's head posture and underhook recovery will matter whenever the exchange compresses."
-        },
-        {
-          "fight_news": "Daukaus can improve his chances by making Barriault defend several connected attacks instead of repeatedly shooting from distance. A failed entry that becomes a clinch or snap-down still asks a question; a failed entry followed by a stationary reset invites Barriault's volume. Watch whether Daukaus can interrupt combinations without spending the whole round backing up."
-        },
-        {
-          "fight_news": "Barriault's pace can become an advantage if he keeps the exchanges upright and denies long grappling pauses. However, sustained output is expensive when every break requires a hard escape. A drop in combination length after successive clinches would suggest that Daukaus is imposing a larger workload than the visible strike totals capture."
-        }
-      ]
-    },
-    {
-      "title": "Louis Jourdain vs Timmy Cuamba",
-      "items": [
-        {
-          "fight_news": "Jourdain's lead-leg attacks can do more than accumulate damage: they can slow Cuamba's exits and make follow-up punches easier to line up. Cuamba needs to answer or reposition before the kicks become uncontested. If Jourdain can kick without absorbing a clean return, his range control becomes more credible as the fight develops."
-        },
-        {
-          "fight_news": "Cuamba should protect the position before trying to explode out of a scramble. Turning away without controlling Jourdain's hands could allow a transition onto the back; staying square with frames preserves a route to standing. Jourdain's grappling advantage would be easier to trust if he can retain control after Cuamba's first escape attempt."
-        },
-        {
-          "fight_news": "Cuamba's distance striking has produced more significant strikes absorbed than landed across his UFC sample. A patient countering approach therefore needs visible clean returns to justify low activity. If Jourdain supplies both initiative and effective contact, Cuamba may need to increase output earlier than a finish-focused game plan would prefer."
-        }
-      ]
-    },
-    {
-      "title": "Mandel Nallo vs Nate Landwehr",
-      "items": [
-        {
-          "fight_news": "Nallo has a three-inch listed reach advantage, but that helps only if he makes Landwehr cross dangerous space before exchanging. Straight shots and lateral exits can separate clean offense from a mutual pocket trade. If Landwehr repeatedly reaches chest-to-chest range without taking a meaningful shot, Nallo's length is not controlling the matchup."
-        },
-        {
-          "fight_news": "Landwehr's pressure can expose Nallo's responses under a sustained workload, yet forward movement also risks walking onto knees or uppercuts. The key distinction is whether Landwehr closes behind offense or simply absorbs contact to get near him. Nallo's early power should carry more predictive weight if he stays balanced enough to defend the next rush."
-        },
-        {
-          "fight_news": "Nallo's career wins have all been finishes, leaving less evidence for his ability to secure a close UFC decision over three rounds. If the early finish does not materialize, watch whether his output and defensive footwork remain organized. Landwehr can make the later rounds competitive by maintaining effective offense rather than merely surviving."
-        }
-      ]
-    },
-    {
-      "title": "Tanner Boser vs Jhonata Diniz",
-      "items": [
-        {
-          "fight_news": "Diniz has a four-inch listed reach advantage, creating a difficult entry problem for Boser. Boser may need to make him reset with feints and lateral movement before stepping into punching range. If Boser advances straight behind a single shot, Diniz has more opportunity to meet him with a counter before he can exit."
-        },
-        {
-          "fight_news": "Boser's movement should be judged by whether it creates unanswered scoring exchanges. Circling without landing leaves Diniz free to occupy the center and choose his attacks. Diniz, in turn, needs to cut off exits rather than follow Boser around the perimeter; repeated direction changes would reveal whether that pressure is economical."
-        },
-        {
-          "fight_news": "Neither fighter's UFC statistical profile shows an established offensive takedown game. A sudden wrestling attempt is therefore a tactical possibility rather than a dependable baseline. If one does complete a takedown, the ability to hold position and land strikes will matter more than assuming the fight has permanently changed into a grappling contest."
-        }
-      ]
-    },
-    {
-      "title": "Julien Leblanc vs Nick Galanti",
-      "items": [
-        {
-          "fight_news": "Galanti's contract-winning right hook came from close range, making an unprotected clinch entry a meaningful risk for Leblanc. Leblanc can reduce that exposure by connecting his approach to a jab or a level change. Galanti's timing is more threatening if Leblanc repeatedly arrives upright with his hands occupied reaching for grips."
-        },
-        {
-          "fight_news": "A 35-second showcase provides little evidence about Galanti's response to extended resistance. If Leblanc can survive the first exchanges and force successive clinch breaks, Galanti's recovery between efforts becomes a useful read. Leblanc also needs to preserve safe head position when those breaks become scrambles instead of rushing to stand."
-        }
-      ]
-    },
-    {
-      "title": "Javad Mahjoub vs Joel Faglier",
-      "items": [
-        {
-          "fight_news": "Mahjoub's judo experience suggests a route through body locks and off-balancing, but MMA removes the jacket grips and adds strikes. The first clinch will test that translation. Faglier can make throws harder by keeping his hips back and fighting for inside position; Mahjoub needs to establish control before committing his weight to a turn."
-        },
-        {
-          "fight_news": "A throw that lands Mahjoub on top would be more informative than an isolated burst of aggression. If he can stabilize and strike, Faglier must solve both the takedown and the ground position. If Faglier immediately stands or reverses, the clinch advantage is less decisive and Mahjoub may pay repeatedly for each attempt."
-        }
-      ]
-    },
-    {
-      "title": "Katlyn Cerminara vs Mackenzie Stiller",
-      "items": [
-        {
-          "fight_news": "Cerminara can ask Stiller to cross repeated jabs and kicks before she reaches a usable grip. Stiller's submission threat becomes more relevant once she settles into a controlling position, so the entry and stabilization matter separately. Cerminara should be favored by long stretches of clean distance work, but fewer exchanges alone would not demonstrate effective range control."
-        },
-        {
-          "fight_news": "Cerminara's lengthy absence creates uncertainty about timing rather than proof of physical decline. Watch her reactions after Stiller's first feints and level changes: balanced counters and immediate exits would reduce that concern. Delayed resets or retreating straight to the fence would give Stiller access to the clinch without requiring a refined distance attack."
-        },
-        {
-          "fight_news": "Stiller's recent regional bouts were at strawweight, while this assignment is at flyweight. The move may reduce the weight-cut burden but also expose her to a larger, experienced opponent. If she reaches the clinch yet cannot turn or displace Cerminara, her submission skills may remain difficult to bring into play."
-        }
-      ]
-    },
-    {
-      "title": "Chad Anheliger vs Steven Koslow",
-      "items": [
-        {
-          "fight_news": "Koslow's most important task is securing a position he can retain after Anheliger's first escape. Advancing immediately toward a submission can surrender top control if the veteran creates space. Anheliger, meanwhile, needs to make Koslow restart the entry rather than allowing a failed shot to become an uninterrupted chain of grappling attacks."
-        },
-        {
-          "fight_news": "Both men return after long UFC absences, which makes old per-minute rates a weak basis for a confident pace forecast. The second round should reveal more: does Koslow keep connecting takedowns after the initial submission opportunity passes, and can Anheliger still create clean combinations after repeated escapes? Those responses matter more than early activity alone."
-        }
-      ]
-    },
-    {
-      "title": "Melissa Croden vs Chelsea Chandler",
-      "items": [
-        {
-          "fight_news": "Croden can test Chandler's defense by pairing straight punches with an angle change before the return exchange. Chandler needs to turn that movement into a physical clinch or force Croden to reset without scoring. If Croden repeatedly lands and leaves untouched, Chandler's forward pressure may be consuming energy without narrowing the striking gap."
-        },
-        {
-          "fight_news": "Chandler's armbar threat makes extended posting during a scramble hazardous for Croden. Croden should first recover her elbow position and base before trying to stand explosively. Conversely, Chandler risks losing a useful top position if she falls back on an attack without securing the arm; the transition can change both finish risk and round momentum."
-        },
-        {
-          "fight_news": "Croden has previous late finishes and five-round experience, but that does not guarantee a pace advantage against this opponent. The stronger live indicator is whether she can maintain clean offense after clinch exchanges. Chandler can alter that trajectory by making Croden carry weight and defend grips between the striking exchanges."
-        }
-      ]
-    },
-    {
-      "title": "Cody Chovancek vs SuYoung You",
-      "items": [
-        {
-          "fight_news": "You's repeated takedown attempts can test Chovancek's ability to defend beyond the first sprawl. Chovancek needs an underhook and a clear separation, not just a momentary stop, to resume striking on his terms. If You keeps attaching to the hips after being denied, his persistence may matter more than the success rate of individual shots."
-        },
-        {
-          "fight_news": "Chovancek's debut makes his response to prolonged UFC wrestling difficult to project. Early striking success would be less reassuring if each defensive sequence takes longer to escape. You should improve his prospects if he converts pressure into useful ground offense; ineffective holding would leave Chovancek opportunities to win exchanges after each reset."
-        }
-      ]
-    }
+    {"title":"Renato Moicano vs. Tom Nolan","items":[{"fight_news":"The five-round hinge is whether Nolan can hold long range without letting Moicano turn exits into clinches or mat returns. Nolan's cleaner early minutes matter most if he can leave every exchange without accepting prolonged fence work."},{"fight_news":"Watch Nolan after Moicano's first sustained pressure sequence. If he keeps center and separates safely, he can bank rounds; if he absorbs repeated physical resets, Moicano's pace and submission layers become the larger late-fight variable."}]},
+    {"title":"Randy Brown vs. Jacobe Smith","items":[{"fight_news":"Brown's length can force Smith to cover distance before initiating physical exchanges. Smith's best adjustment is to enter behind feints and connect wrestling attempts rather than chasing an open-space shot from too far out."},{"fight_news":"The clinch is the diagnostic: Brown needs enough framing and underhook control to make Smith restart, while Smith benefits if he can turn that length into sustained fence time and repeated defensive work."}]},
+    {"title":"Yana Santos vs. Luana Santos","items":[{"fight_news":"The tactical question is who owns the space between kicking range and the clinch. Yana can make entries awkward, while Luana's athletic transitions are most valuable when she forces reactive grappling exchanges."},{"fight_news":"A sustained top-control sequence could reshape the judging picture. If neither fighter can hold position, clean countering and command of the cage may decide what looks like a competitive three-round fight."}]},
+    {"title":"Ode' Osbourne vs. Cody Durden","items":[{"fight_news":"Osbourne's speed is most dangerous when Durden has to shoot from too far away. Durden's path is to hide level changes behind punches and make Osbourne defend multiple attempts rather than a single obvious entry."},{"fight_news":"The first failed takedown matters more than the first landed strike. If Durden stays connected after denial, he can drain the burst game; clean Osbourne resets instead shift the fight toward faster open-space exchanges."}]},
+    {"title":"Zachary Reese vs. Mickey Gall","items":[{"fight_news":"Reese's reach should create a useful long-range advantage only if he avoids giving Gall easy body locks while extending on straight attacks. Gall's clearest route is to make the first transition messy."},{"fight_news":"The early read is whether Gall can force Reese to hand-fight and defend grips. If not, Reese can use the larger cage space to build a high-volume striking fight without exposing himself to extended scrambles."}]},
+    {"title":"Jean-Paul Lebosnoyani vs. Farman Hasanov","items":[{"fight_news":"Hasanov's unbeaten record is less important than his response to the first adverse sequence. Lebosnoyani can test that by changing pressure and making Hasanov solve more than one tempo."},{"fight_news":"The more exchanges occur in each phase, the more the established fighter's experience becomes relevant. Hasanov benefits from short, decisive bursts rather than long scrambling chains that demand accumulated decision-making."}]},
+    {"title":"Francis Marshall vs. Dakota Hope","items":[{"fight_news":"Marshall can make this a decision about initiative: first man into the clinch, first man to win the reset, first man to make the other defend. Hope should prioritize denying second efforts rather than overreacting to the opening attack."},{"fight_news":"Close fights can swing on low-cost control. The fighter who lands, exits, and makes the opponent restart can look busier to judges without taking the risks that create a late reversal."}]},
+    {"title":"Rodrigo Sezinando vs. Theodor Berggren","items":[{"fight_news":"Sezinando's best script is to use early initiative to make Berggren reveal whether he can defend successive phase changes. Berggren's counter is to layer enough offense that Sezinando cannot settle into one rhythm."},{"fight_news":"The final minute of each round may be decisive. A late positional advance or sustained cage sequence can erase an otherwise even striking frame on scorecards."}]},
+    {"title":"Julian Erosa vs. JeongYeong Lee","items":[{"fight_news":"Erosa's experience often comes with volatility, making defensive discipline more valuable than matching volume. Lee should let Erosa's entries create countering windows rather than forcing an equally reckless pace."},{"fight_news":"The durability question cuts both ways. Whoever maintains shape after the first hard exchange can turn chaos into repeatable scoring, while a rushed follow-up can create the exact reversal the other fighter needs."}]},
+    {"title":"Nick Klein vs. Joseph Kropschot","items":[{"fight_news":"Klein and Kropschot should treat the first wrestling exchange as information, not a must-win scramble. The fighter who learns the opponent's balance and returns to range cleanly can preserve energy for deciding moments."},{"fight_news":"Cage positioning may outweigh raw output. Repeatedly giving up center forces lower-percentage exits and can lose close minutes without the kind of major damage that makes an obvious scoring difference."}]},
+    {"title":"Talita Alencar vs. Piera Rodriguez","items":[{"fight_news":"Alencar's strongest route is to make Rodriguez solve layered grappling threats without conceding clean striking entries. Rodriguez should use volume to prevent Alencar from choosing when the fight becomes a clinch battle."},{"fight_news":"The scoring distinction is control versus meaningful offense. If Alencar cannot advance position, Rodriguez's work at distance becomes more persuasive; if Alencar repeatedly forces fence resets, that pace changes the contest's texture."}]},
+    {"title":"Lucia Szabova vs. Tainara Lisboa","items":[{"fight_news":"Szabova's undefeated status will be tested most by how she handles a fight that does not follow her preferred opening script. Lisboa can improve upset chances by disrupting rhythm and demanding repeated defensive decisions."},{"fight_news":"Early composure is the key signal. If Szabova controls range and chooses engagements, her unbeaten momentum stays meaningful; if Lisboa makes her chase or defend extended clinches, the fight gains a much wider volatility band."}]}
   ]
 }

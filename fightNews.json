@@ -1,165 +1,22 @@
 {
   "feed_version": 1,
-  "event": "UFC Fight Night: Buckley vs. Malott",
-  "event_date": "October 17, 2026",
-  "venue": "Rogers Place, Edmonton, Alberta, Canada",
+  "event": "UFC Fight Night: Moicano vs. Nolan",
+  "event_date": "October 31, 2026",
+  "venue": "Meta APEX, Las Vegas, Nevada, United States",
   "tier": "free",
   "spotlight_image": "/images/hero-fight.jpg",
   "bouts": [
-    {
-      "title": "Joaquin Buckley vs Mike Malott",
-      "items": [
-        {
-          "fight_news": "Joaquin Buckley and Mike Malott headline in Edmonton on October 17. Buckley enters at 21-8 and Malott at 14-2-1, with the No. 10 and No. 13 welterweights meeting in a non-title main event."
-        },
-        {
-          "fight_news": "Buckley is looking to end a two-fight losing streak after facing Kamaru Usman and Sean Brady. Before those setbacks, he won six consecutive welterweight bouts, including stoppages of Stephen Thompson and Colby Covington."
-        },
-        {
-          "fight_news": "Malott has won four straight since his loss to Neil Magny. His latest victory was a third-round stoppage of Gilbert Burns in April, and Edmonton marks his second consecutive main-event assignment in Canada."
-        },
-        {
-          "fight_news": "The October 17 prelims begin at 5pm Eastern and the main card at 8pm Eastern. In India, those starts are October 18 at 2:30am and 5:30am respectively. The United States broadcast is on Paramount+."
-        }
-      ]
-    },
-    {
-      "title": "Erin Blanchfield vs Jasmine Jasudavicius",
-      "items": [
-        {
-          "fight_news": "Erin Blanchfield returns after submitting Tracy Cortez in November 2025. She previously defeated Rose Namajunas in Edmonton, giving the American another opportunity to build on a successful appearance in the same city."
-        },
-        {
-          "fight_news": "Jasmine Jasudavicius rebounded from her loss to Manon Fiorot with a unanimous-decision victory over Karine Silva in April. Blanchfield is her next chance to establish herself among the division's leading championship candidates."
-        },
-        {
-          "fight_news": "Blanchfield brings an 8-1 UFC record into this matchup, while Jasudavicius is 9-3 in the promotion. With Natalia Silva having won the flyweight title earlier this month, this meeting carries significant contender stakes."
-        }
-      ]
-    },
-    {
-      "title": "Kyle Nelson vs Cristian Perez Gonzalez",
-      "items": [
-        {
-          "fight_news": "Kyle Nelson returns after Terrance McKinney stopped him in 24 seconds in March. He had beaten Matt Frevola by unanimous decision the previous October, making this a chance to restart his lightweight momentum."
-        },
-        {
-          "fight_news": "Cristian Perez Gonzalez makes his UFC debut against an opponent who first entered the promotion in 2018. The Mexican lightweight receives a veteran test on a main card featuring several established Canadian competitors."
-        }
-      ]
-    },
-    {
-      "title": "Marc-Andre Barriault vs Kyle Daukaus",
-      "items": [
-        {
-          "fight_news": "Marc-Andre Barriault enters at 17-11 after consecutive decision losses to Shara Magomedov and Michal Oleksiejczuk. The Canadian middleweight's last win was a first-round knockout of Bruno Silva in May 2025."
-        },
-        {
-          "fight_news": "Kyle Daukaus looks to rebound after Bo Nickal stopped him in June. His return to the UFC had begun with quick wins over Michel Pereira and Gerald Meerschaert, bringing him back into contention for meaningful middleweight assignments."
-        }
-      ]
-    },
-    {
-      "title": "Louis Jourdain vs Timmy Cuamba",
-      "items": [
-        {
-          "fight_news": "Louis Jourdain earned his UFC contract by submitting Magno Dias in the third round of their September 2025 Contender Series bout. He joins older brother Charles on the roster and now faces Timmy Cuamba at bantamweight."
-        },
-        {
-          "fight_news": "Cuamba returns after a second-round submission loss to Benardo Sopaj in May. That defeat followed victories over Roberto Romero and ChangHo Lee, giving the American a chance to resume the progress he made in 2025."
-        }
-      ]
-    },
-    {
-      "title": "Mandel Nallo vs Nate Landwehr",
-      "items": [
-        {
-          "fight_news": "Mandel Nallo seeks his first UFC win after Jai Herbert stopped him in April. The Canadian lightweight earned his contract with a first-round finish of Samuel Silva on Contender Series and enters this assignment at 14-4."
-        },
-        {
-          "fight_news": "Nate Landwehr moves into this lightweight matchup after three consecutive stoppage defeats at featherweight. His most recent loss came against Cub Swanson in April, making Edmonton a rebuilding opportunity for the longtime action fighter."
-        }
-      ]
-    },
-    {
-      "title": "Tanner Boser vs Jhonata Diniz",
-      "items": [
-        {
-          "fight_news": "Tanner Boser returns after a second-round stoppage loss to Gokhan Saricam in April. The Bonnyville-born heavyweight gets another Canadian appearance as he looks for a win in his second UFC stint."
-        },
-        {
-          "fight_news": "Jhonata Diniz brings a 9-2 MMA record and a substantial professional kickboxing background. His two MMA defeats have come inside the UFC, and this matchup pairs him with an opponent who has competed professionally since 2012."
-        }
-      ]
-    },
-    {
-      "title": "Julien Leblanc vs Nick Galanti",
-      "items": [
-        {
-          "fight_news": "Julien Leblanc returns after Robert Valentin submitted him in the first round of his April UFC debut. The Canadian middleweight previously won a regional championship against former UFC fighter Darion Weeks."
-        },
-        {
-          "fight_news": "Nick Galanti earned his UFC contract with a 35-second knockout of Carlos Petruzzella in August. The former regional middleweight champion now faces Leblanc in his first UFC appearance."
-        }
-      ]
-    },
-    {
-      "title": "Javad Mahjoub vs Joel Faglier",
-      "items": [
-        {
-          "fight_news": "Javad Mahjoub brings an Olympic judo background to his UFC debut. Born in Iran and later based in Canada, he competed for the Refugee Olympic Team in Tokyo before pursuing his MMA career."
-        },
-        {
-          "fight_news": "Joel Faglier is also scheduled for his first UFC appearance. At 25, he faces the 35-year-old Mahjoub in a heavyweight pairing that gives both newcomers an immediate opportunity to establish themselves."
-        }
-      ]
-    },
-    {
-      "title": "Katlyn Cerminara vs Mackenzie Stiller",
-      "items": [
-        {
-          "fight_news": "Katlyn Cerminara returns for her first fight since a March 2024 decision loss to Maycee Barber. The former flyweight title challenger enters at 18-6 and has faced many of the division's leading names."
-        },
-        {
-          "fight_news": "Mackenzie Stiller makes her UFC debut as the replacement for Jamey-Lyn Horth. She submitted Kendra McIntyre by first-round armbar in February and has also appeared on The Ultimate Fighter."
-        }
-      ]
-    },
-    {
-      "title": "Chad Anheliger vs Steven Koslow",
-      "items": [
-        {
-          "fight_news": "Chad Anheliger returns after a November 2024 decision loss to Cody Gibson. The Canadian bantamweight enters at 13-8 and previously defeated Charalampos Grigoriou over three rounds."
-        },
-        {
-          "fight_news": "Steven Koslow returns to the UFC after Cameron Saaiman stopped him in December 2022. His six professional wins all came by first-round submission, while his only UFC appearance reached the third round."
-        }
-      ]
-    },
-    {
-      "title": "Melissa Croden vs Chelsea Chandler",
-      "items": [
-        {
-          "fight_news": "Melissa Croden enters at 8-3 after a unanimous-decision win over Daria Zhelezniakova in April. That result followed a loss to Luana Santos, giving the Canadian bantamweight a chance to build consecutive UFC victories."
-        },
-        {
-          "fight_news": "Chelsea Chandler returned to the win column by submitting Priscila Cachoeira with a first-round armbar in June. She enters at 7-4 after previously dropping consecutive fights to Yana Santos and Joselyne Edwards."
-        },
-        {
-          "fight_news": "Croden has six knockout victories, while Chandler has wins by both strikes and submission. Both have experience beyond the UFC, with Croden having challenged for a regional title over five rounds and Chandler developing through an all-women's promotion."
-        }
-      ]
-    },
-    {
-      "title": "Cody Chovancek vs SuYoung You",
-      "items": [
-        {
-          "fight_news": "Cody Chovancek makes his UFC debut after developing on the Canadian regional circuit. The Niagara Top Team bantamweight joins a card also featuring teammates Mike Malott and Jasmine Jasudavicius."
-        },
-        {
-          "fight_news": "SuYoung You returns after Elijah Smith submitted him in March. The Road to UFC bantamweight tournament winner had previously earned decision victories over Jieleyisi Baergeng, AJ Cunningham, and Xiao Long."
-        }
-      ]
-    }
+    {"title":"Renato Moicano vs. Tom Nolan","items":[{"fight_news":"No. 12 Renato Moicano headlines against No. 14 Tom Nolan in a five-round lightweight fight. Moicano returned to the win column with a second-round finish in April, while the 26-year-old Nolan rides a five-fight winning streak into the biggest opportunity of his career."},{"fight_news":"This is a meaningful lower-top-15 lightweight contest: the Brazilian veteran brings main-event experience, while the rising Australian can take a significant rankings step by defeating him."}]},
+    {"title":"Randy Brown vs. Jacobe Smith","items":[{"fight_news":"Veteran welterweight Randy Brown, 20-8, meets unbeaten Jacobe Smith, 13-0. Smith has a chance to add a seasoned UFC opponent to his perfect record, while Brown can use his broader top-level experience to halt the prospect's rise."},{"fight_news":"The matchup is a classic established-contender test for an unbeaten fighter: Brown's career sample is much larger, but Smith arrives without a professional loss."}]},
+    {"title":"Yana Santos vs. Luana Santos","items":[{"fight_news":"No. 6 Yana Santos faces No. 7 Luana Santos in a ranked women's bantamweight matchup. Yana is 17-8 and Luana is 11-2; both bring three-fight winning streaks into a bout that has real divisional consequences."},{"fight_news":"The shared surname masks an important fight just outside the title picture. A decisive win would give either Santos a strong argument for a higher-ranked opponent."}]},
+    {"title":"Ode' Osbourne vs. Cody Durden","items":[{"fight_news":"Flyweights Ode' Osbourne and Cody Durden meet on the main card. Durden owns an 18-11-1 record, and Osbourne is looking to turn a difficult recent stretch into fresh momentum against another experienced UFC roster regular."},{"fight_news":"Both have spent enough time in the promotion for this to be a useful momentum fight rather than a newcomer showcase, with a strong performance capable of changing their short-term trajectory."}]},
+    {"title":"Zachary Reese vs. Mickey Gall","items":[{"fight_news":"Middleweight Zachary Reese meets submission-minded veteran Mickey Gall. Reese enters 10-4, while Gall is returning after time away from competition and seeks to snap a three-fight losing streak."},{"fight_news":"For Reese, Gall is a recognizable opponent and a visible chance to keep building at 185 pounds. For Gall, the bout is a chance to restart his UFC run with a needed win."}]},
+    {"title":"Jean-Paul Lebosnoyani vs. Farman Hasanov","items":[{"fight_news":"Jean-Paul Lebosnoyani, 11-2, meets undefeated Farman Hasanov, 6-0, at welterweight. Lebosnoyani brings the deeper professional sample, while Hasanov carries unbeaten momentum into a significant early-career test."},{"fight_news":"The matchup pits a more seasoned fighter against a prospect who has not yet lost. It gives Hasanov an immediate opportunity to show his record translates against a proven opponent."}]},
+    {"title":"Francis Marshall vs. Dakota Hope","items":[{"fight_news":"Featherweights Francis Marshall and Dakota Hope meet on the prelims. Marshall is 10-3 and Hope is 11-2, placing two fighters with comparable experience totals in a useful divisional measuring-stick bout."},{"fight_news":"There are no ranking stakes, but a clean win can create late-year momentum in a crowded featherweight division and separate the winner from the roster middle."}]},
+    {"title":"Rodrigo Sezinando vs. Theodor Berggren","items":[{"fight_news":"Rodrigo Sezinando takes on Theodor Berggren at welterweight. Sezinando brings a 9-2 record; Berggren enters at 8-4, making this a closely matched prelim bout between fighters still building their UFC standing."},{"fight_news":"A composed performance matters here: neither man has title-picture pressure, but a win creates a clearer platform for the next booking at 170 pounds."}]},
+    {"title":"Julian Erosa vs. JeongYeong Lee","items":[{"fight_news":"Veteran featherweight Julian Erosa, with 31 career wins, faces JeongYeong Lee, who brings an 11-3 record. Lee can make a useful statement against an experienced action fighter with a long UFC résumé."},{"fight_news":"Erosa remains a recognizable benchmark at featherweight. A win for Lee would be a valuable signal that he can handle a veteran accustomed to chaotic fights."}]},
+    {"title":"Nick Klein vs. Joseph Kropschot","items":[{"fight_news":"Middleweights Nick Klein and Joseph Kropschot meet in a close-in-experience matchup. Klein is 6-3, while Kropschot is 9-3, giving each a straightforward chance to create separation from the middleweight pack."},{"fight_news":"Neither man enters under ranking pressure, so the bout is about building roster momentum through a disciplined, decisive performance."}]},
+    {"title":"Talita Alencar vs. Piera Rodriguez","items":[{"fight_news":"Women's strawweights Talita Alencar and Piera Rodriguez meet with strong early records. Alencar is 8-1-1 and Rodriguez is 12-2, providing an intriguing contrast between a compact résumé and a larger professional sample."},{"fight_news":"The winner can establish a sturdier case to climb the strawweight ladder. Rodriguez brings more total experience, while Alencar enters with fewer setbacks."}]},
+    {"title":"Lucia Szabova vs. Tainara Lisboa","items":[{"fight_news":"Unbeaten Lucia Szabova puts her 12-0 record on the line against Tainara Lisboa at women's flyweight. Lisboa is 7-4 and has the opportunity to disrupt a rising undefeated prospect's momentum."},{"fight_news":"For Szabova, this is an important spotlight test of an unbeaten start. Lisboa can change the storyline with an upset over a fighter who has yet to lose."}]}
   ]
 }
