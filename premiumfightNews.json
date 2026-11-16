@@ -1,23 +1,79 @@
 {
   "feed_version": 1,
-  "event": "UFC 334: Gane vs. Hokit",
-  "event_date": "November 14, 2026",
-  "venue": "Madison Square Garden, New York City, New York, United States",
+  "event": "UFC Fight Night: Procházka vs. Stirling",
+  "event_date": "November 21, 2026",
+  "venue": "ABHA Arena, Doha, Qatar",
   "tier": "premium",
   "spotlight_image": "/images/hero-fight.jpg",
   "bouts": [
-    {"title":"Ciryl Gane vs. Josh Hokit","items":[{"fight_news":"Gane’s early job is to keep the center without backing straight to the fence, where Hokit can turn explosive entries into clinch and power exchanges."},{"fight_news":"A calm second and third round favors Gane’s read-and-react style; Hokit needs meaningful moments before the champion has mapped his entry rhythm."}]},
-    {"title":"Kayla Harrison vs. Amanda Nunes","items":[{"fight_news":"Harrison’s clearest route is to turn open-space striking into repeated fence connections, where body-lock and mat-return pressure can tax Nunes."},{"fight_news":"Nunes must make Harrison pay on the first level change, not merely defend the finish; stuffing the shot and reclaiming center changes the scoring picture."}]},
-    {"title":"Caio Borralho vs. Yousri Belgaroui","items":[{"fight_news":"Borralho should benefit if he mixes feints with level changes and forces Belgaroui to defend more than he initiates. The danger is becoming predictable on entries."},{"fight_news":"Belgaroui’s best scoring window is likely the break from clinches and failed shots, when Borralho is resetting his stance and the middle reopens."}]},
-    {"title":"Uros Medic vs. Kevin Holland","items":[{"fight_news":"Medic needs disciplined pocket exits; Holland’s length becomes most dangerous when opponents finish combinations square and give him a stationary target."},{"fight_news":"Holland’s tactical choice is whether to make this a long-range kickboxing contest or disrupt Medic with clinch pressure. Either choice needs consistency."}]},
-    {"title":"Bilal Hasan vs. Luis Gurule","items":[{"fight_news":"Hasan’s unbeaten status matters less than how he handles the first hard counter or scramble. A prospect’s defensive reactions are the useful predictive signal."},{"fight_news":"Gurule should force longer exchanges and make Hasan solve resets under fatigue; a low-output start risks letting the younger fighter dictate tempo."}]},
-    {"title":"Stephen Thompson vs. Charles Radtke","items":[{"fight_news":"Thompson needs the wide lanes that let him glide off the centerline. Radtke’s route is to remove those lanes with cage pressure and tight quarters."},{"fight_news":"The decisive read is whether Radtke can enter behind feints without eating the first counter. Reaching from too far out gives Thompson clean looks."}]},
-    {"title":"Drew Dober vs. Chris Duncan","items":[{"fight_news":"Dober is most dangerous when an opponent accepts a sustained trading rhythm. Duncan should vary exits and deny him planted exchanges that build momentum."},{"fight_news":"Duncan’s opportunity is to make Dober reset after the first punch, mixing clinch contact with angle changes instead of contesting every exchange at boxing range."}]},
-    {"title":"Jim Miller vs. Terrance McKinney","items":[{"fight_news":"McKinney’s opening pace can be decisive, but he must avoid spending every explosive sequence at once. Miller is skilled at surviving disorder and capitalizing when urgency fades."},{"fight_news":"Miller’s fight improves if he can force layered grappling exchanges rather than defend one clean entry. Extended transitions test McKinney’s choices more than a brief scramble."}]},
-    {"title":"Donte Johnson vs. Cesar Almeida","items":[{"fight_news":"Johnson should avoid treating an unbeaten record as a reason to chase. Building behind range makes Almeida show which defensive layer breaks first."},{"fight_news":"Almeida can change the fight by punishing predictable level changes or linear entries. The first time Johnson resets after a failed attack will be revealing."}]},
-    {"title":"Jared Gordon vs. Melquizael Costa","items":[{"fight_news":"Costa’s volume is most useful if it moves Gordon backward before the clinch forms. Letting Gordon set his feet near the fence invites grinding exchanges."},{"fight_news":"Gordon needs to turn defensive moments into tie-ups rather than retreat in straight lines. Winning transition minutes can neutralize Costa’s open-space work."}]},
-    {"title":"Macy Chiasson vs. Bia Mesquita","items":[{"fight_news":"Chiasson should use her length to make Mesquita cross open space before grappling. Giving away free clinch entries would hand Mesquita her preferred phase."},{"fight_news":"Mesquita’s key adjustment is chaining attempts after the first defense. Repeated mat returns could swing close rounds even if a single shot does not finish."}]},
-    {"title":"Juan Diaz vs. Alateng Heili","items":[{"fight_news":"Diaz benefits from a measured tempo that keeps combinations short and preserves position. Overcommitting can turn a clean round into a scramble-heavy one."},{"fight_news":"Heili should make the contest physically layered early, using clinch contact and varied entries to test whether Diaz holds composure once the rhythm becomes uneven."}]},
-    {"title":"Evan Elder vs. Samuel Sanches","items":[{"fight_news":"Elder’s most valuable work may come after Sanches throws first; clean counters can discourage a fighter who expects to dictate the initiative."},{"fight_news":"Sanches should avoid a single-speed approach. Changing between distance, clinch contact, and exit angles makes it harder for Elder to settle into counter timing."}]}
+    {
+      "title": "Jiří Procházka vs. Navajo Stirling",
+      "items": [
+        { "fight_news": "Procházka’s entries can create instant offense but also expose him during resets. Stirling’s cleanest early route is to stay long, make Procházka cross open space, and punish the exit rather than chasing exchanges." },
+        { "fight_news": "The first clinch exchanges are a key read. If Procházka can force Stirling backward and work him along the fence, he may disrupt the younger fighter’s preferred distance; if Stirling keeps the head position and exits cleanly, the pressure could become predictable." },
+        { "fight_news": "Stirling’s recent knockout run raises the early-danger ceiling, but a five-round debut at this level tests whether he can preserve shot selection after the first surge. Procházka’s late-round volatility means neither man benefits from a low-output waiting game." },
+        { "fight_news": "A Procházka win is most likely to develop through layered pressure and opportunistic chaos once Stirling’s stance narrows. A Stirling win becomes more plausible if he repeatedly wins the first counter after Procházka’s wide attacks and forces a more cautious second half." }
+      ]
+    },
+    {
+      "title": "Aljamain Sterling vs. Kevin Vallejos",
+      "items": [
+        { "fight_news": "Sterling’s best path is not merely a takedown count; it is making Vallejos defend the fence, stand, and defend again before he can set his combinations. Repeated mat returns can score even without long control stretches." },
+        { "fight_news": "Vallejos should be strongest when he can keep the center, punish Sterling’s level-change entries with straight shots, then leave on an angle before the clinch forms. Trading extended hooks near the fence invites the grappling sequence Sterling wants." },
+        { "fight_news": "The fight may hinge on the first minute after a failed Sterling shot. If Vallejos creates visible damage there, judges may value his cleaner moments; if Sterling immediately reconnects to the body lock, the sequence can become a cumulative control problem." }
+      ]
+    },
+    {
+      "title": "Dan Hooker vs. Brian Ortega",
+      "items": [
+        { "fight_news": "Hooker’s length and volume matter most if he can keep Ortega at the end of straight attacks without overcommitting in the pocket. Ortega is dangerous when opponents extend combinations and leave their hips reachable during the finish." },
+        { "fight_news": "Ortega’s clearest adjustment window is after Hooker’s first sustained kicking sequence: catching or crowding the kick can turn range exchanges into clinches, where Hooker must prioritize balance over output." },
+        { "fight_news": "The recent turnaround creates a durability and pace question for Hooker, while Ortega’s layoff from the cancelled booking shifts focus to timing. Watch whether either man slows his decision-making after absorbing the first clean body shots." }
+      ]
+    },
+    {
+      "title": "Kyoji Horiguchi vs. Asu Almabayev",
+      "items": [
+        { "fight_news": "Almabayev’s chain wrestling is most effective when he converts first contact into fence pressure instead of shooting from open space. Horiguchi’s footwork can make single attempts expensive if he is allowed to circle freely." },
+        { "fight_news": "Horiguchi can tilt the striking exchanges by attacking the body and legs before Almabayev settles his level changes. The risk is lingering in front of the wrestler after combinations, where the return shot becomes easier to time." },
+        { "fight_news": "Judging could reward whoever owns the transitions rather than simple position. Almabayev needs consequential control or advancement; Horiguchi needs to make each escape lead immediately into visible scoring offense." }
+      ]
+    },
+    {
+      "title": "Jared Cannonier vs. Ikram Aliskerov",
+      "items": [
+        { "fight_news": "Cannonier’s age and power do not remove his early threat, but the matchup asks whether he can keep Aliskerov at boxing range without being backed to the fence. Aliskerov benefits if Cannonier must react to level changes before throwing." },
+        { "fight_news": "Aliskerov’s clearest script is to mix straight entries with wrestling feints, forcing Cannonier to plant before changing levels or returning upstairs. Purely trading at midrange leaves more room for Cannonier’s counters." },
+        { "fight_news": "The first defended takedown will be revealing. Cannonier needs to reset in the center and make Aliskerov pay on the exit; Aliskerov needs to preserve connection and turn defense into clinch minutes rather than conceding a clean break." }
+      ]
+    },
+    {
+      "title": "Aleksandre Topuria vs. Santiago Luna",
+      "items": [
+        { "fight_news": "With limited shared UFC data, the safest model is to value who wins space first rather than assume a long technical pattern. Topuria should benefit from compact pressure only if he closes behind a jab rather than marching into Luna’s open-field volume." },
+        { "fight_news": "Luna’s pace can create an optics edge if Topuria waits, but his high-output style also leaves transition windows after long combinations. The decisive read is whether Topuria can make those resets physical with clinches or counters." }
+      ]
+    },
+    {
+      "title": "Shamil Gaziev vs. Tallison Teixeira",
+      "items": [
+        { "fight_news": "At heavyweight, the technical priority is energy management after the first collision. Gaziev should benefit from forcing Teixeira to defend the fence and carry weight, while Teixeira’s opportunity is to keep the exchanges at long range before clinches accumulate." },
+        { "fight_news": "A fast finish is always live, but the more diagnostic sign is who recovers best after the first hard miss or scramble. The fighter who can resume disciplined offense instead of loading up has the more sustainable path." }
+      ]
+    },
+    {
+      "title": "Amir Albazi vs. Alessandro Costa",
+      "items": [
+        { "fight_news": "Albazi’s advantage grows if he turns striking exchanges into extended grappling sequences instead of treating takedowns as isolated moments. Costa’s defense must include immediate separation after the stand-up, not only avoiding the initial shot." },
+        { "fight_news": "Costa can disrupt the preferred script by attacking the body and making Albazi reach on entries. If Albazi begins shooting from too far out, Costa’s best scoring windows arrive before the clinch is established." }
+      ]
+    },
+    {
+      "title": "Jake Matthews vs. Tahir Abdullayev",
+      "items": [
+        { "fight_news": "The opponent change shifts the preparation question toward Matthews: early minutes should show whether he uses conservative range work to collect reads or tries to impose veteran pace immediately. A new opponent can alter familiar timing more than broad style labels suggest." },
+        { "fight_news": "Abdullayev’s best upset route is to make the first exchanges competitive and avoid giving Matthews long, low-risk phases to calibrate. Matthews becomes more dangerous if he can establish a predictable rhythm before the midpoint of round one." }
+      ]
+    }
   ]
 }

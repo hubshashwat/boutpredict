@@ -1,23 +1,79 @@
 {
   "feed_version": 1,
-  "event": "UFC 334: Gane vs. Hokit",
-  "event_date": "November 14, 2026",
-  "venue": "Madison Square Garden, New York City, New York, United States",
+  "event": "UFC Fight Night: Procházka vs. Stirling",
+  "event_date": "November 21, 2026",
+  "venue": "ABHA Arena, Doha, Qatar",
   "tier": "free",
   "spotlight_image": "/images/hero-fight.jpg",
   "bouts": [
-    {"title":"Ciryl Gane vs. Josh Hokit","items":[{"fight_news":"UFC heavyweight champion Ciryl Gane makes his first title defense against unbeaten No. 4 contender Josh Hokit in the Madison Square Garden main event."},{"fight_news":"Gane enters at 14-2, while Hokit is 10-0 and has won three of his first four UFC bouts by knockout. It is a champion-versus-rising-challenger title fight."}]},
-    {"title":"Kayla Harrison vs. Amanda Nunes","items":[{"fight_news":"Women’s bantamweight champion Kayla Harrison defends against former two-division champion Amanda Nunes in the co-main event."},{"fight_news":"Harrison is 19-1 and returns after a lengthy injury absence; Nunes brings a 23-5 record and the stature of a former two-division UFC champion."}]},
-    {"title":"Caio Borralho vs. Yousri Belgaroui","items":[{"fight_news":"No. 5 middleweight Caio Borralho meets Yousri Belgaroui on the main card. Borralho enters at 18-2, while Belgaroui is 11-3."},{"fight_news":"Borralho’s ranked position makes this a meaningful opportunity for Belgaroui to announce himself in the middleweight picture."}]},
-    {"title":"Uros Medic vs. Kevin Holland","items":[{"fight_news":"Ranked welterweights Uros Medic and Kevin Holland meet on the main card, with Medic listed No. 12 and Holland No. 15."},{"fight_news":"Medic brings a 14-3 record into the fight; Holland arrives at 29-15 with far more UFC rounds and high-profile experience."}]},
-    {"title":"Bilal Hasan vs. Luis Gurule","items":[{"fight_news":"Unbeaten Bilal Hasan, 10-0, faces Luis Gurule, 11-4, in a flyweight main-card bout."},{"fight_news":"Hasan’s unblemished record gives this matchup prospect stakes, while Gurule arrives with the experience of a 15-fight professional ledger."}]},
-    {"title":"Stephen Thompson vs. Charles Radtke","items":[{"fight_news":"Stephen Thompson meets Charles Radtke in a welterweight bout announced as Thompson’s final UFC appearance."},{"fight_news":"Thompson enters at 17-9-1 against Radtke’s 12-5, making the retirement-fight storyline one of the event’s central prelim narratives."}]},
-    {"title":"Drew Dober vs. Chris Duncan","items":[{"fight_news":"Drew Dober and Chris Duncan bring a lightweight matchup to the prelims. Dober is 29-15 and Duncan is 15-3."},{"fight_news":"The bout pairs Dober’s long UFC tenure with a younger opponent carrying a markedly smaller but successful professional record."}]},
-    {"title":"Jim Miller vs. Terrance McKinney","items":[{"fight_news":"Veteran Jim Miller faces Terrance McKinney in a lightweight prelim. Miller is 39-19; McKinney is 18-9."},{"fight_news":"The booking puts one of the division’s most seasoned names opposite an opponent with less than half his number of professional wins."}]},
-    {"title":"Donte Johnson vs. Cesar Almeida","items":[{"fight_news":"Unbeaten middleweight Donte Johnson, 9-0, meets Cesar Almeida, 7-3, on the prelims."},{"fight_news":"Johnson’s perfect start is the public hook here, while Almeida supplies a tested three-loss-and-rebound history."}]},
-    {"title":"Jared Gordon vs. Melquizael Costa","items":[{"fight_news":"Jared Gordon takes on Melquizael Costa in an early-prelim lightweight bout. Gordon is 21-9 with one no contest; Costa is 26-8."},{"fight_news":"Costa’s larger win total meets Gordon’s durable UFC résumé in a matchup built around contrasting career mileage."}]},
-    {"title":"Macy Chiasson vs. Bia Mesquita","items":[{"fight_news":"No. 9 Macy Chiasson meets No. 11 Bia Mesquita in a women’s bantamweight early-prelim matchup."},{"fight_news":"Chiasson is 11-6, while unbeaten Mesquita is 8-0, giving the bout both rankings relevance and a veteran-versus-undefeated angle."}]},
-    {"title":"Juan Diaz vs. Alateng Heili","items":[{"fight_news":"Juan Diaz faces Alateng Heili in a bantamweight early prelim. Diaz enters at 16-1-1, while Heili is 18-10-2."},{"fight_news":"Diaz’s single-loss record gives him momentum entering a fight with a far more experienced opponent in Heili."}]},
-    {"title":"Evan Elder vs. Samuel Sanches","items":[{"fight_news":"Evan Elder and Samuel Sanches open the card’s lightweight action. Elder is 10-2 and Sanches is 11-1."},{"fight_news":"Both fighters arrive with only a small number of losses, making this a clean depth-card meeting of two strong winning records."}]}
+    {
+      "title": "Jiří Procházka vs. Navajo Stirling",
+      "items": [
+        { "fight_news": "Former UFC light heavyweight champion Jiří Procházka headlines the Doha card against unbeaten Navajo Stirling. The matchup pairs an established five-round veteran with a rising contender who has built a 6-0 UFC run." },
+        { "fight_news": "Procházka enters after a title-fight loss to Carlos Ulberg, while Stirling has won three straight by knockout in 2026. It is a major step up in opposition for Stirling and a pivotal rebound spot for Procházka." },
+        { "fight_news": "The main event is a ranked light-heavyweight meeting: Procházka is listed No. 2 and Stirling No. 5. Five rounds give both fighters more time than a standard bout to establish their preferred rhythm." },
+        { "fight_news": "Procházka is known for pressure and unorthodox offense; Stirling has emerged as a composed, rangy finisher. The headline question is whether veteran experience or the unbeaten contender’s momentum carries further in Doha." }
+      ]
+    },
+    {
+      "title": "Aljamain Sterling vs. Kevin Vallejos",
+      "items": [
+        { "fight_news": "Former bantamweight champion Aljamain Sterling continues his featherweight run against Argentina’s Kevin Vallejos. Sterling is ranked No. 4 at 145 pounds and Vallejos No. 9, giving the co-main immediate divisional relevance." },
+        { "fight_news": "Sterling brings championship-level UFC experience, while Vallejos arrives as one of the division’s newer ranked names. The bout puts a proven veteran against a younger fighter moving quickly through the featherweight field." },
+        { "fight_news": "This is a three-round featherweight contest, so it carries a different pacing frame from the main event. Sterling’s experience across high-stakes fights contrasts with Vallejos’ opportunity to take a sizeable ranking jump." }
+      ]
+    },
+    {
+      "title": "Dan Hooker vs. Brian Ortega",
+      "items": [
+        { "fight_news": "Dan Hooker and Brian Ortega meet in a ranked lightweight bout, with Hooker listed No. 14 and Ortega No. 13. Both are long-time fan favorites making a consequential move through one of the UFC’s deepest divisions." },
+        { "fight_news": "Hooker returns quickly after a first-round loss to Salahdine Parnasse, while Ortega is back after withdrawing from a planned Renato Moicano fight because of a cut. Each man has a clear chance to restart momentum." },
+        { "fight_news": "The matchup brings together Hooker’s high-volume striking identity and Ortega’s reputation as a dangerous finisher. It is an experienced matchup with little room for either fighter to absorb another setback." }
+      ]
+    },
+    {
+      "title": "Kyoji Horiguchi vs. Asu Almabayev",
+      "items": [
+        { "fight_news": "Kyoji Horiguchi faces Asu Almabayev in a ranked flyweight matchup. Horiguchi is listed No. 5 and Almabayev No. 7, placing the winner in a useful position near the division’s upper tier." },
+        { "fight_news": "Horiguchi arrives with elite experience across major promotions, while Kazakhstan’s Almabayev has become a familiar UFC contender through a grappling-heavy approach. The pairing offers a meaningful contrast in career paths." },
+        { "fight_news": "This is one of five ranked contests on the main card. The winner strengthens a claim for tougher flyweight opposition, while the loser risks losing ground in a crowded rankings picture." }
+      ]
+    },
+    {
+      "title": "Jared Cannonier vs. Ikram Aliskerov",
+      "items": [
+        { "fight_news": "Veteran Jared Cannonier meets Ikram Aliskerov in a ranked middleweight fight. Cannonier is listed No. 12 and Aliskerov No. 13, making this a direct opportunity to gain position inside the top 15." },
+        { "fight_news": "Cannonier has fought for the UFC middleweight title and remains one of the division’s most experienced names. Aliskerov represents the newer generation trying to turn a high-profile veteran matchup into a rankings breakthrough." },
+        { "fight_news": "The fight is scheduled on the main card and carries straightforward stakes: an established contender defending relevance against a rising opponent seeking a signature win." }
+      ]
+    },
+    {
+      "title": "Aleksandre Topuria vs. Santiago Luna",
+      "items": [
+        { "fight_news": "Aleksandre Topuria and Santiago Luna open the preliminary card in a bantamweight bout. The matchup gives both men a chance to make a visible statement on an internationally focused UFC event in Qatar." },
+        { "fight_news": "Topuria represents Georgia and Luna Argentina, adding another cross-regional matchup to the Doha card. Neither fighter enters with a current UFC ranking, so a strong performance matters more than divisional arithmetic." }
+      ]
+    },
+    {
+      "title": "Shamil Gaziev vs. Tallison Teixeira",
+      "items": [
+        { "fight_news": "Heavyweights Shamil Gaziev and Tallison Teixeira meet on the prelims. The division’s natural finishing threat gives either man a route to a card-stealing performance without needing a long buildup." },
+        { "fight_news": "Gaziev fights out of Bahrain and Teixeira represents Brazil, making this another international pairing on a Doha event built around global talent. Both will be looking to build momentum at heavyweight." }
+      ]
+    },
+    {
+      "title": "Amir Albazi vs. Alessandro Costa",
+      "items": [
+        { "fight_news": "Amir Albazi returns against Alessandro Costa in a flyweight contest. Albazi is listed No. 9 in the division, so he has a rankings position to protect while Costa can improve his profile with an upset." },
+        { "fight_news": "Albazi represents Iraq and Costa Brazil, continuing the card’s international theme. The matchup sits on the preliminary slate but has direct consequences for the flyweight pecking order." }
+      ]
+    },
+    {
+      "title": "Jake Matthews vs. Tahir Abdullayev",
+      "items": [
+        { "fight_news": "Jake Matthews faces Tahir Abdullayev at welterweight after the originally announced opponent changed. Matthews brings extensive UFC experience into a matchup with an opponent getting a major opportunity on the Doha card." },
+        { "fight_news": "The replacement context is the central storyline: Matthews must adjust to a new opponent, while Abdullayev gets the chance to introduce himself against a seasoned UFC veteran." }
+      ]
+    }
   ]
 }
