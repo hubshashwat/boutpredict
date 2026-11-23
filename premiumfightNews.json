@@ -1,79 +1,9 @@
 {
   "feed_version": 1,
-  "event": "UFC Fight Night: Procházka vs. Stirling",
-  "event_date": "November 21, 2026",
-  "venue": "ABHA Arena, Doha, Qatar",
+  "event": "",
+  "event_date": "",
+  "venue": "",
   "tier": "premium",
   "spotlight_image": "/images/hero-fight.jpg",
-  "bouts": [
-    {
-      "title": "Jiří Procházka vs. Navajo Stirling",
-      "items": [
-        { "fight_news": "Procházka’s entries can create instant offense but also expose him during resets. Stirling’s cleanest early route is to stay long, make Procházka cross open space, and punish the exit rather than chasing exchanges." },
-        { "fight_news": "The first clinch exchanges are a key read. If Procházka can force Stirling backward and work him along the fence, he may disrupt the younger fighter’s preferred distance; if Stirling keeps the head position and exits cleanly, the pressure could become predictable." },
-        { "fight_news": "Stirling’s recent knockout run raises the early-danger ceiling, but a five-round debut at this level tests whether he can preserve shot selection after the first surge. Procházka’s late-round volatility means neither man benefits from a low-output waiting game." },
-        { "fight_news": "A Procházka win is most likely to develop through layered pressure and opportunistic chaos once Stirling’s stance narrows. A Stirling win becomes more plausible if he repeatedly wins the first counter after Procházka’s wide attacks and forces a more cautious second half." }
-      ]
-    },
-    {
-      "title": "Aljamain Sterling vs. Kevin Vallejos",
-      "items": [
-        { "fight_news": "Sterling’s best path is not merely a takedown count; it is making Vallejos defend the fence, stand, and defend again before he can set his combinations. Repeated mat returns can score even without long control stretches." },
-        { "fight_news": "Vallejos should be strongest when he can keep the center, punish Sterling’s level-change entries with straight shots, then leave on an angle before the clinch forms. Trading extended hooks near the fence invites the grappling sequence Sterling wants." },
-        { "fight_news": "The fight may hinge on the first minute after a failed Sterling shot. If Vallejos creates visible damage there, judges may value his cleaner moments; if Sterling immediately reconnects to the body lock, the sequence can become a cumulative control problem." }
-      ]
-    },
-    {
-      "title": "Dan Hooker vs. Brian Ortega",
-      "items": [
-        { "fight_news": "Hooker’s length and volume matter most if he can keep Ortega at the end of straight attacks without overcommitting in the pocket. Ortega is dangerous when opponents extend combinations and leave their hips reachable during the finish." },
-        { "fight_news": "Ortega’s clearest adjustment window is after Hooker’s first sustained kicking sequence: catching or crowding the kick can turn range exchanges into clinches, where Hooker must prioritize balance over output." },
-        { "fight_news": "The recent turnaround creates a durability and pace question for Hooker, while Ortega’s layoff from the cancelled booking shifts focus to timing. Watch whether either man slows his decision-making after absorbing the first clean body shots." }
-      ]
-    },
-    {
-      "title": "Kyoji Horiguchi vs. Asu Almabayev",
-      "items": [
-        { "fight_news": "Almabayev’s chain wrestling is most effective when he converts first contact into fence pressure instead of shooting from open space. Horiguchi’s footwork can make single attempts expensive if he is allowed to circle freely." },
-        { "fight_news": "Horiguchi can tilt the striking exchanges by attacking the body and legs before Almabayev settles his level changes. The risk is lingering in front of the wrestler after combinations, where the return shot becomes easier to time." },
-        { "fight_news": "Judging could reward whoever owns the transitions rather than simple position. Almabayev needs consequential control or advancement; Horiguchi needs to make each escape lead immediately into visible scoring offense." }
-      ]
-    },
-    {
-      "title": "Jared Cannonier vs. Ikram Aliskerov",
-      "items": [
-        { "fight_news": "Cannonier’s age and power do not remove his early threat, but the matchup asks whether he can keep Aliskerov at boxing range without being backed to the fence. Aliskerov benefits if Cannonier must react to level changes before throwing." },
-        { "fight_news": "Aliskerov’s clearest script is to mix straight entries with wrestling feints, forcing Cannonier to plant before changing levels or returning upstairs. Purely trading at midrange leaves more room for Cannonier’s counters." },
-        { "fight_news": "The first defended takedown will be revealing. Cannonier needs to reset in the center and make Aliskerov pay on the exit; Aliskerov needs to preserve connection and turn defense into clinch minutes rather than conceding a clean break." }
-      ]
-    },
-    {
-      "title": "Aleksandre Topuria vs. Santiago Luna",
-      "items": [
-        { "fight_news": "With limited shared UFC data, the safest model is to value who wins space first rather than assume a long technical pattern. Topuria should benefit from compact pressure only if he closes behind a jab rather than marching into Luna’s open-field volume." },
-        { "fight_news": "Luna’s pace can create an optics edge if Topuria waits, but his high-output style also leaves transition windows after long combinations. The decisive read is whether Topuria can make those resets physical with clinches or counters." }
-      ]
-    },
-    {
-      "title": "Shamil Gaziev vs. Tallison Teixeira",
-      "items": [
-        { "fight_news": "At heavyweight, the technical priority is energy management after the first collision. Gaziev should benefit from forcing Teixeira to defend the fence and carry weight, while Teixeira’s opportunity is to keep the exchanges at long range before clinches accumulate." },
-        { "fight_news": "A fast finish is always live, but the more diagnostic sign is who recovers best after the first hard miss or scramble. The fighter who can resume disciplined offense instead of loading up has the more sustainable path." }
-      ]
-    },
-    {
-      "title": "Amir Albazi vs. Alessandro Costa",
-      "items": [
-        { "fight_news": "Albazi’s advantage grows if he turns striking exchanges into extended grappling sequences instead of treating takedowns as isolated moments. Costa’s defense must include immediate separation after the stand-up, not only avoiding the initial shot." },
-        { "fight_news": "Costa can disrupt the preferred script by attacking the body and making Albazi reach on entries. If Albazi begins shooting from too far out, Costa’s best scoring windows arrive before the clinch is established." }
-      ]
-    },
-    {
-      "title": "Jake Matthews vs. Tahir Abdullayev",
-      "items": [
-        { "fight_news": "The opponent change shifts the preparation question toward Matthews: early minutes should show whether he uses conservative range work to collect reads or tries to impose veteran pace immediately. A new opponent can alter familiar timing more than broad style labels suggest." },
-        { "fight_news": "Abdullayev’s best upset route is to make the first exchanges competitive and avoid giving Matthews long, low-risk phases to calibrate. Matthews becomes more dangerous if he can establish a predictable rhythm before the midpoint of round one." }
-      ]
-    }
-  ]
+  "bouts": []
 }
