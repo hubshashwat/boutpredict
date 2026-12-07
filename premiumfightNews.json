@@ -1,173 +1,23 @@
 {
   "feed_version": 1,
-  "event": "UFC Fight Night: Adesanya vs. Kopylov",
-  "event_date": "December 5, 2026",
-  "venue": "The Venue, Riyadh, Saudi Arabia",
+  "event": "UFC 335: Oliveira vs. Lopes",
+  "event_date": "December 12, 2026",
+  "venue": "T-Mobile Arena, Las Vegas, Nevada",
   "tier": "premium",
   "spotlight_image": "/images/hero-fight.jpg",
   "bouts": [
-    {
-      "title": "Israel Adesanya vs. Roman Kopylov",
-      "items": [
-        {
-          "fight_news": "Adesanya’s 80-inch reach has historically mattered most at the distance where he does most of his work. About 92 percent of his UFC significant strikes have landed standing. Watch the quiet stretches of the opening round. If Kopylov is the one landing between the bigger exchanges, Adesanya’s reach is carrying less weight in the scoring than it appears."
-        },
-        {
-          "fight_news": "Kopylov mixed takedowns into his split-decision win over decorated kickboxer Cesar Almeida. That makes a prolonged striking match an assumption worth testing. Watch whether the first extended clinch ends with a clean break or on the mat. A grounded exchange would show Kopylov is bringing a second way to change the pace of a close round."
-        },
-        {
-          "fight_news": "Kopylov stopped Chris Curtis with one second left in the third round. That is evidence his timing can hold deep into a three-round fight, with rounds four and five still an open question in a UFC headliner. If the bout gets there, compare his output after the third-round break with his output after the second."
-        },
-        {
-          "fight_news": "The important detail from the Pyfer fight is how quickly one clean connection changed the rest of the exchange. Pyfer turned that moment into sustained offense on the ground. Against Kopylov, watch whether Adesanya can clear the space immediately after being hit cleanly. Repeated follow-up offense would make individual exchanges more consequential than the overall strike count."
-        }
-      ]
-    },
-    {
-      "title": "Ian Machado Garry vs. Yaroslav Amosov",
-      "items": [
-        {
-          "fight_news": "Amosov’s finish of Álvarez came via arm triangle, while his finish of Magny came via anaconda. The different positions matter more here than the submission streak itself. Watch the first sustained grappling exchange. If Amosov can keep attacking through a change of position, a single escape may do little to reduce Garry’s time spent defending."
-        },
-        {
-          "fight_news": "Garry has already won a five-round striking match against Carlos Prates. That gives his distance management a meaningful reference point, though Amosov poses a different threat on the way in. Watch how many of Garry’s clean strikes are followed by a full reset in open space. Repeated immediate contact from Amosov would make Garry’s preferred rhythm harder to maintain."
-        },
-        {
-          "fight_news": "One judge gave Garry two rounds against Makhachev while the other two gave him one. Watch how Garry and Amosov close out rounds where neither has established a clear lead. A clean scoring sequence in the final minute can separate an otherwise even round, especially if the early exchanges produced little clear offense."
-        }
-      ]
-    },
-    {
-      "title": "Luke Riley vs. Gabriel Santos",
-      "items": [
-        {
-          "fight_news": "Santos has five career wins by rear-naked choke, so a free exchange ending with Riley’s back exposed could matter more than the preceding strikes. The first time they go to the floor, watch whether Riley returns directly to his feet or spends time carrying Santos behind him. That gives a better read on the grappling risk than the takedown count alone."
-        },
-        {
-          "fight_news": "Riley landed 100 significant strikes across three rounds against Aswell, giving him a useful full-distance reference alongside his stoppages. Watch what happens in the middle of round two if Santos stays with him early. A steady rate of clean connections would strengthen Riley’s case on volume, while long stretches with few clean strikes would make each fighter’s isolated moments more important."
-        }
-      ]
-    },
-    {
-      "title": "Levan Chokheli vs. Islam Dulatov",
-      "items": [
-        {
-          "fight_news": "Dulatov finished Vanilto Antunes with an elbow in his Contender Series bout. That makes the moments just after the distance closes worth watching against Chokheli, especially if their opening exchanges bring them into repeated brief clinches. If Dulatov lands the clearer shots there, the matchup has a meaningful scoring phase beyond clean exchanges at range."
-        },
-        {
-          "fight_news": "Neither fighter has completed a UFC round. Chokheli’s lone appearance lasted 23 seconds, while Dulatov’s ended at 4:06 of the first. If both reach the second round, watch whether the cleaner work still comes in the same bursts after the break or whether the pace turns intermittent. Their UFC debuts give little evidence for that phase."
-        }
-      ]
-    },
-    {
-      "title": "Mairon Santos vs. Akbar Abdullaev",
-      "items": [
-        {
-          "fight_news": "Abdullaev’s five-round fight with Tang Kai showed a different kind of offense from his quick finishes. He repeatedly turned exchanges into takedowns and produced offense from top position. The signal in Riyadh is whether the first of those transitions leads to sustained control or a quick Santos escape. That would tell viewers how much of Abdullaev’s regional success is transferring."
-        },
-        {
-          "fight_news": "Santos remained effective late against Naimov, landing the decisive right hand in round three after using leg kicks earlier. Abdullaev has also recorded a fifth-round finish, so there is little basis to give either fighter a default late edge. If the fight reaches round three, watch whose clean connections survive the pace of the first two."
-        }
-      ]
-    },
-    {
-      "title": "Magomed Tuchalov vs. Ion Cutelaba",
-      "items": [
-        {
-          "fight_news": "Tuchalov landed eight takedowns on 14 attempts against Ribeiro in his only UFC fight. Cutelaba has stopped 32 of 42 takedown attempts across his UFC career, so eight completions are a poor baseline for Riyadh. Watch what follows the first completed takedown. Sustained control would make Tuchalov’s wrestling a stronger factor than several quick returns to standing."
-        },
-        {
-          "fight_news": "Tuchalov has a three-inch reach advantage, but Ribeiro still edged him 39–35 in significant strikes over 15 minutes. In stretches spent at distance, watch who lands the cleaner shots as the exchange ends. If Cutelaba consistently answers before they reset, Tuchalov’s reach may do less to separate them on the scorecards than the measurements suggest."
-        }
-      ]
-    },
-    {
-      "title": "Uran Satybaldiev vs. Ivan Gnizditskiy",
-      "items": [
-        {
-          "fight_news": "Satybaldiev converted an early grappling opportunity against Nurgozhay into an Ezekiel choke. The unfinished question on the other side is how Gnizditskiy handles the time immediately after the fight hits the mat. Watch whether he can break contact and return to standing quickly. Prolonged positional exchanges would bring Satybaldiev’s submission threat into the bout more often."
-        },
-        {
-          "fight_news": "Gnizditskiy has never reached the third round in seven professional fights. Satybaldiev has gone the distance in the UFC, although that fight was against a heavyweight, which limits the comparison. If they reach the final round, watch whether Gnizditskiy still initiates exchanges at the same rate after the break. His first seven results leave that part of the matchup open."
-        }
-      ]
-    },
-    {
-      "title": "Abdul Hussein vs. Hecher Sosa",
-      "items": [
-        {
-          "fight_news": "Sosa attempted 11 takedowns across his Contender Series appearance and UFC debut, so his three-inch reach advantage tells only part of the story. Watch where extended contact ends when he moves forward. Clean breaks would leave him more time to use his reach, while sustained exchanges against the fence would put a larger share of the round into contested grappling."
-        },
-        {
-          "fight_news": "Hussein’s UFC debut still produced a submission in the third round. Sosa has twice gone the full distance in front of UFC judges and swept the cards against Mackson Lee, including one 30–26. If they split the opening rounds, watch who can continue creating meaningful offense in the last two minutes. Both have shown they can win minutes after the initial pace has settled."
-        }
-      ]
-    },
-    {
-      "title": "Mateusz Rębecki vs. Elves Brener",
-      "items": [
-        {
-          "fight_news": "Rębecki’s submission of Roosevelt Roberts came in the first round, but Grant Dawson found a rear-naked choke against him with 18 seconds left in round three. Brener’s ability to extend a scramble makes the way each exchange ends worth tracking. If Rębecki regularly settles on top, the risk looks different from a fight where both keep trading position on the ground."
-        },
-        {
-          "fight_news": "Brener rallied to stop Kutateladze in the third round, and Rębecki won a close decision after a full three rounds with Myktybek Orolbai. A fast first round need not set the rest of the fight’s pace. Watch whether the fighter who took the worse of the early exchanges can still match the other’s output after the second-round break."
-        }
-      ]
-    },
-    {
-      "title": "Modestino Rodrigues vs. Matthieu Duclos",
-      "items": [
-        {
-          "fight_news": "Rodrigues’ contract-winning appearance offered only 15 seconds of evidence against Holmes. If Duclos stays with him through the first burst, watch whether Rodrigues can restart his offense after a reset without giving away clean returns. That is a sharper read on how his power carries into a competitive round than the speed of his last finish."
-        },
-        {
-          "fight_news": "Across his UFC debut and Contender Series appearance, 45 of Duclos’ 48 significant strikes landed standing. If Rodrigues turns the opening into a prolonged clinch, it would move Duclos away from where he has done almost all of his recorded scoring. Watch whether the first clinch ends quickly or occupies enough of the round to limit that standing output."
-        }
-      ]
-    },
-    {
-      "title": "Bruno Silva vs. Jafel Filho",
-      "items": [
-        {
-          "fight_news": "Filho secured first-round submissions from different positions against Daniel Barez and Ode’ Osbourne. The useful early read is whether the first sustained ground exchange gives him time to progress after initial contact. If Silva repeatedly returns to his feet quickly, Filho has to recreate that opportunity throughout the round instead of building on one position."
-        },
-        {
-          "fight_news": "Silva has landed roughly 86 percent of his UFC significant strikes standing, and Filho’s loss to Allan Nascimento was scored 29–28 by all three judges. That makes the clean standing exchanges in a close round worth tracking. If Silva can land consistently in the gaps between grappling sequences, Filho’s isolated threats may leave plenty of the round open to interpretation."
-        }
-      ]
-    },
-    {
-      "title": "Pavel Andrusca vs. Mahammadali Osmanli",
-      "items": [
-        {
-          "fight_news": "Andrusca attempted 19 takedowns against Wood and still landed 50 significant strikes across three rounds. The question is how much his offense depends on being able to change phases. If Osmanli denies the early attempts but Andrusca keeps landing cleanly after the resets, the French debut offers a broader template than the wrestling volume alone."
-        },
-        {
-          "fight_news": "Osmanli’s only UFC appearance ended after 2:19, leaving little evidence about his ability to keep the same pace across rounds in this setting. Watch how his output changes once Andrusca has made him defend for several minutes. A second round with the same activity would answer a question his UFC sample has yet to reach."
-        }
-      ]
-    },
-    {
-      "title": "Marco Tulio vs. JunYong Park",
-      "items": [
-        {
-          "fight_news": "Park submitted Joseph Holmes, Denis Tiuliulin and Albert Duraev with rear-naked chokes in consecutive UFC appearances. Against Tulio, watch whether his first successful grappling exchange produces prolonged control or simply a brief pause in the striking. The longer Park can keep one position alive, the less often Tulio gets a fresh start at distance."
-        },
-        {
-          "fight_news": "Tulio has seven first-round finishes as a pro. Park’s last four UFC fights all reached a decision, even against opponents who offered different threats. If the first round stays close, watch whether Tulio’s clean strikes still come at the same rate late in the second. A visible drop would make it harder for him to separate over three rounds."
-        }
-      ]
-    },
-    {
-      "title": "Anvarbek Daniyalbekov vs. Robert Bryczek",
-      "items": [
-        {
-          "fight_news": "Daniyalbekov has recorded five finishes after the first round, and Bryczek’s UFC stoppage against Tavares came in the third. Their early power is useful context, but the drop in output after a hard first round is more telling. Watch whether either still lands cleanly while the other is mostly resetting, especially late in round two."
-        },
-        {
-          "fight_news": "Bryczek has defended about 79 percent of UFC takedown attempts, yet Rodolfo Vieira still beat him on all three cards. Daniyalbekov has a combat sambo background, though he has no UFC data. If he reaches the clinch, watch whether that contact creates sustained effective offense. The takedown defense percentage alone cannot explain those close-range minutes."
-        }
-      ]
-    }
+    {"title":"Charles Oliveira vs. Diego Lopes","items":[{"fight_news":"Oliveira’s clearest route is to turn Lopes’s aggressive entries into clinch exchanges and back takes before the challenger settles into open-space combinations. Lopes’s first defensive reactions under the fence are the key early read."},{"fight_news":"Lopes is entering a five-round lightweight fight for the first time. If he can keep Oliveira working on exits rather than accepting extended scrambles, his power and pace are more likely to carry into the later rounds."}]},
+    {"title":"Alex Pereira vs. Sergei Pavlovich","items":[{"fight_news":"This matchup may hinge on who claims the center without overcommitting. Pereira’s kicking range can slow a rush, but Pavlovich’s punching bursts become much more dangerous if Pereira is repeatedly backed to the fence."},{"fight_news":"Pereira’s heavyweight sample is limited, so the first clinch and sustained exchange matter greatly. Pavlovich forcing pocket exchanges would test Pereira’s ability to reset safely under heavyweight pressure."}]},
+    {"title":"Brandon Moreno vs. Charles Johnson","items":[{"fight_news":"Moreno is most dangerous when he chains boxing into level changes and makes opponents solve more than one layer. Johnson needs disciplined long range and clean clinch breaks to prevent that rhythm."},{"fight_news":"If Johnson keeps winning the first exchange after each reset, this becomes a volume-and-space problem for Moreno. Repeated Moreno body or hip entries would make close rounds lean toward control time."}]},
+    {"title":"King Green vs. Jared Gordon","items":[{"fight_news":"Green’s loose defensive style can invite a messy tempo, while Gordon benefits by staying set through combinations instead of chasing single shots. The rematch favors the fighter who remains composed after scrambles."},{"fight_news":"At a 165-pound catchweight and with a late booking, cardio and weight-management certainty are reduced. Early clinch strength and recovery after the first hard exchange should reveal whose preparation translated best."}]},
+    {"title":"Damian Pinas vs. Christopher Ewert","items":[{"fight_news":"A replacement opponent creates an information problem rather than a simple advantage. Pinas should establish the first reliable phase—range, clinch, or mat—rather than assume Ewert resembles the original opponent."},{"fight_news":"Ewert’s debut pressure point is defensive decision-making after first contact. If he exits the fence without yielding repeated clinch control, the replacement dynamic becomes less important and the fight can open up."}]},
+    {"title":"Kyler Phillips vs. Ethyn Ewing","items":[{"fight_news":"Phillips layers feints, stance changes, and takedown threats until opponents freeze. Ewing’s job is to make Phillips finish exchanges before he can build that variety."},{"fight_news":"Ewing’s response to body work and level changes in round one is the actionable read. Hesitant sprawls or fence retreats could produce long control sequences; clean answers keep Phillips at a predictable range."}]},
+    {"title":"Chase Hooper vs. Chris Padilla","items":[{"fight_news":"Hooper benefits when transitions become long and untidy, especially when opponents expose their backs trying to stand. Padilla should prioritize strong first escapes over repeatedly conceding the same grappling sequence."},{"fight_news":"Padilla’s best route is to make Hooper pay for entries before the fight becomes a mat battle. If Hooper must shoot from too far away, the striking exchanges can change the risk calculation quickly."}]},
+    {"title":"Chris Gutierrez vs. Cody Haddon","items":[{"fight_news":"Gutierrez’s kicking game works best when it controls the lead leg and makes opponents reset before throwing. Haddon needs layered entries rather than offering a stationary leg target at range."},{"fight_news":"Haddon can change the fight by turning entries into clinch pressure, but only if he exits safely. Repeated clean breaks favor Gutierrez’s timing; sustained fence work shifts the judging picture."}]},
+    {"title":"Quentin Pasley vs. Junior Tafa","items":[{"fight_news":"The first minute deserves extra weight: Tafa’s danger rises in clean striking exchanges, while Pasley’s path improves if he can deny open lanes and turn the contest into clinch-and-position work."},{"fight_news":"Pasley must hold center after throwing. Retreating in straight lines gives Tafa a reset-and-fire rhythm; successful angle exits make this light-heavyweight matchup more sustainable."}]},
+    {"title":"Jacqueline Cavalcanti vs. Michelle Montague","items":[{"fight_news":"Cavalcanti benefits if she keeps a measured range and makes Montague cross space without a setup. Montague’s early success depends on forcing exchanges before that tempo is established."},{"fight_news":"Control of cage geography may matter as much as visible damage. The fighter consistently ending exchanges in the center is more likely to take tight rounds on the scorecards."}]},
+    {"title":"Roque Conceicao vs. Nilson Rojas","items":[{"fight_news":"Conceicao’s favorite status matters only if he dictates the first scramble rather than merely winning space. Rojas needs to make the contest high-output and force transitions to create volatility."},{"fight_news":"If Conceicao gets to choose when exchanges begin, the bout is less likely to become the kind of unstable contest an underdog needs. Rojas’s first defensive and offensive scramble is the practical indicator."}]},
+    {"title":"Malcolm Wellmaker vs. John Yannis","items":[{"fight_news":"A late booking rewards simple, repeatable choices. Wellmaker should make Yannis solve basic range and defensive responsibility before opening his offense rather than chasing a highlight."},{"fight_news":"Yannis’s most valuable signal is whether he returns to center after the first clean connection. Making Wellmaker defend would turn short-notice uncertainty into a live factor rather than a footnote."}]},
+    {"title":"Angela Hill vs. Shanelle Dyer","items":[{"fight_news":"Hill’s experience is most useful if she layers body work, clinch friction, and late-round volume instead of accepting a static kickboxing match. Dyer should preserve space and avoid repeated fence entries."},{"fight_news":"Dyer’s route is to win cleaner moments without allowing Hill to bank activity between them. If Hill begins finding the body and clinch by round two, the veteran’s scoring path expands."}]}
   ]
 }

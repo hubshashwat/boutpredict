@@ -1,173 +1,23 @@
 {
   "feed_version": 1,
-  "event": "UFC Fight Night: Adesanya vs. Kopylov",
-  "event_date": "December 5, 2026",
-  "venue": "The Venue, Riyadh, Saudi Arabia",
+  "event": "UFC 335: Oliveira vs. Lopes",
+  "event_date": "December 12, 2026",
+  "venue": "T-Mobile Arena, Las Vegas, Nevada",
   "tier": "free",
   "spotlight_image": "/images/hero-fight.jpg",
   "bouts": [
-    {
-      "title": "Israel Adesanya vs. Roman Kopylov",
-      "items": [
-        {
-          "fight_news": "Roman Kopylov steps into the Riyadh main event on three days’ notice after Shara Magomedov withdrew with an illness. It is Kopylov’s first UFC headliner and gives the Russian middleweight a chance to face a former two-time champion in a bout scheduled for five rounds."
-        },
-        {
-          "fight_news": "Adesanya enters at 24–6 and No. 9 in the middleweight division. His four straight losses include title bouts against Sean Strickland and Dricus Du Plessis, followed by second-round stoppage losses to Nassourdine Imavov and Joe Pyfer. Riyadh is his first appearance since the Pyfer fight in March."
-        },
-        {
-          "fight_news": "Kopylov put together two wins in 2026 after back-to-back decision losses the previous year. He beat Marco Tulio by unanimous decision in May, then stopped Ateba Gautier in the first round in October. He enters at 16–5, with 13 career knockout wins."
-        },
-        {
-          "fight_news": "The main event closes the December 5 card at The Venue, the UFC’s third visit to Riyadh. The six-fight main card is scheduled to begin at 1 p.m. ET, or 9 p.m. in Riyadh, after eight prelims."
-        }
-      ]
-    },
-    {
-      "title": "Ian Machado Garry vs. Yaroslav Amosov",
-      "items": [
-        {
-          "fight_news": "The welterweight co-main matches No. 1 Ian Machado Garry with No. 12 Yaroslav Amosov. Garry gets a chance to rebound after challenging for the belt in August. For Amosov, it is his first shot at a UFC opponent ranked inside the division’s top five."
-        },
-        {
-          "fight_news": "Garry’s last outing was a five-round unanimous-decision loss to welterweight champion Islam Makhachev in August. He had beaten Belal Muhammad and Carlos Prates by unanimous decision before that title shot, including a win over Muhammad in Doha. He returns to the region with a 17–2 record."
-        },
-        {
-          "fight_news": "Amosov arrives at 30–1 with a Bellator welterweight title on his résumé and two submission wins in as many UFC outings. He finished Neil Magny in the first round of his UFC debut and Joel Álvarez in the second round at UFC 328."
-        }
-      ]
-    },
-    {
-      "title": "Luke Riley vs. Gabriel Santos",
-      "items": [
-        {
-          "fight_news": "Luke Riley won his first three UFC bouts. He stopped Bogdan Grad in his debut, beat Michael Aswell Jr. by unanimous decision in March 2026, then stopped Kai Kamaka III in the first round at UFC 329 in July. The unbeaten English featherweight faces Gabriel Santos in his fourth UFC appearance."
-        },
-        {
-          "fight_news": "Santos dropped his first two UFC bouts, a split decision against Lerone Murphy and a stoppage loss to David Onama. He drew level in the promotion by beating Yizha on points and submitting Jack Jenkins in the third round. The Jenkins win was his most recent appearance, in February 2025."
-        }
-      ]
-    },
-    {
-      "title": "Levan Chokheli vs. Islam Dulatov",
-      "items": [
-        {
-          "fight_news": "Chokheli needed 23 seconds to stop Leon Shahbazyan in his first UFC bout, on the June card in Las Vegas. The Georgian welterweight brings a 15–3 record into his second UFC appearance, with 12 career knockout wins and 11 finishes in the first round."
-        },
-        {
-          "fight_news": "Dulatov stopped Adam Fugitt in his UFC debut in July 2025 after earning his contract on Dana White’s Contender Series. He was due to face Wellington Turman this July before illness forced him out. Riyadh marks his return after more than 16 months outside the cage."
-        }
-      ]
-    },
-    {
-      "title": "Mairon Santos vs. Akbar Abdullaev",
-      "items": [
-        {
-          "fight_news": "Santos won The Ultimate Fighter 32 and has won his first three UFC appearances. He last stopped Muhammad Naimov in the third round at UFC 323 after missing the featherweight mark. Riyadh is his first UFC bout at lightweight, and he weighed 156 pounds for it."
-        },
-        {
-          "fight_news": "Abdullaev earned his UFC contract by stopping Ednilson Santos in 19 seconds on Dana White’s Contender Series. The former ONE standout makes his promotional debut at 14–0, with 13 knockout wins and one submission. He also weighed 156 pounds for the three-round matchup."
-        }
-      ]
-    },
-    {
-      "title": "Magomed Tuchalov vs. Ion Cutelaba",
-      "items": [
-        {
-          "fight_news": "Tuchalov enters Riyadh at 7–0 for his second UFC appearance. He won the UAE Warriors light heavyweight title by knocking out former UFC fighter Caio Machado in the first round in March. In July, he beat Brendson Ribeiro by unanimous decision, the first time he had gone the full three rounds as a pro."
-        },
-        {
-          "fight_news": "Cutelaba has split his two fights in 2026. He submitted Oumar Sy in the first round in March, then lost by second-round TKO to Navajo Stirling in June. The Sy result was his second first-round submission win in his past four appearances, following his February 2025 victory over Ibo Aslan."
-        }
-      ]
-    },
-    {
-      "title": "Uran Satybaldiev vs. Ivan Gnizditskiy",
-      "items": [
-        {
-          "fight_news": "Satybaldiev returns after roughly 15 months away. He lost his first UFC fight by decision to Martin Buday at heavyweight, then dropped to light heavyweight and submitted Diyar Nurgozhay in the first round in Shanghai. Riyadh is his third UFC appearance and his second at 205 pounds."
-        },
-        {
-          "fight_news": "Gnizditskiy makes his UFC debut at 7–0 after stopping Tursunbek Sodikov in the first round in March. Six of his wins came by knockout and one by submission. He weighed 205.5 pounds for his first UFC assignment, while Satybaldiev came in at 204.5."
-        }
-      ]
-    },
-    {
-      "title": "Abdul Hussein vs. Hecher Sosa",
-      "items": [
-        {
-          "fight_news": "Hussein enters at 16–2 after submitting longtime UFC bantamweight Cody Gibson in the third round of his July debut in Abu Dhabi. The win extended his run to 11 consecutive victories by stoppage. His only career decision win came in 2018."
-        },
-        {
-          "fight_news": "Sosa moved to 15–1 with a unanimous decision over Luan Lacerda in his UFC debut in March. He earned the contract by taking a unanimous decision over Mackson Lee on Dana White’s Contender Series. Riyadh is his first UFC outing since the Lacerda win."
-        }
-      ]
-    },
-    {
-      "title": "Mateusz Rębecki vs. Elves Brener",
-      "items": [
-        {
-          "fight_news": "Rębecki stopped Kyle Prepolec in the first round in Belgrade in August. The win ended a three-fight skid against Chris Duncan, Ludovit Klein and Grant Dawson, a stretch that included two decisions and a late submission loss. Riyadh is his chance to put consecutive wins together again."
-        },
-        {
-          "fight_news": "Brener also arrives after a first-round stoppage, against Josiah Harrell in September. That moved him to 4–3 in the UFC. His earlier wins in the promotion include a split decision over Zubaira Tukhugov and stoppages of Guram Kutateladze and Kaynan Kruschewsky."
-        }
-      ]
-    },
-    {
-      "title": "Modestino Rodrigues vs. Matthieu Duclos",
-      "items": [
-        {
-          "fight_news": "Rodrigues makes his UFC debut at 8–1 after stopping Brandon Holmes in 15 seconds on Dana White’s Contender Series. All eight of his professional wins have come by TKO. The 23-year-old Brazilian weighed 185 pounds for his debut assignment."
-        },
-        {
-          "fight_news": "Duclos won his UFC debut in Paris in September, knocking out Luis Felipe Dias at 4:35 of the first round. That appearance came two years after he lost to Marco Tulio on Dana White’s Contender Series. He weighed 185.5 pounds in Riyadh for his second UFC bout."
-        }
-      ]
-    },
-    {
-      "title": "Bruno Silva vs. Jafel Filho",
-      "items": [
-        {
-          "fight_news": "Silva is looking for his first win of 2026 in this all-Brazilian flyweight bout. He lost a split decision to Charles Johnson in March, then was submitted by Edgar Chairez in the first round in June. His most recent win was a third-round submission of HyunSung Park on October 18, 2025."
-        },
-        {
-          "fight_news": "Filho is 3–3 in the UFC and has won all three of those bouts by submission. His last win was a first-round kimura against Clayton Carpenter in October 2025. In his most recent appearance, he dropped a unanimous decision to Cody Durden in April."
-        }
-      ]
-    },
-    {
-      "title": "Pavel Andrusca vs. Mahammadali Osmanli",
-      "items": [
-        {
-          "fight_news": "Andrusca took his UFC debut on short notice at featherweight and beat Nathaniel Wood by unanimous decision in Paris. He arrives in Riyadh at 9–0 and returns to bantamweight for his second appearance, the weight at which he fought before accepting the Wood bout."
-        },
-        {
-          "fight_news": "Osmanli’s previous appearance ended in a first-round disqualification against Ilimbek Akylbek in The Ultimate Fighter 34 bantamweight final after an illegal knee to a grounded opponent. In Riyadh, Osmanli weighed in at 136 pounds and Andrusca at 135.5 pounds."
-        }
-      ]
-    },
-    {
-      "title": "Marco Tulio vs. JunYong Park",
-      "items": [
-        {
-          "fight_news": "Tulio opened his UFC career with stoppage wins over Ihor Potieria and Tresean Gore. His next two outings went the other way, a second-round knockout loss to Christian Leroy Duncan and a unanimous-decision loss to Roman Kopylov. Riyadh is his second appearance of 2026."
-        },
-        {
-          "fight_news": "Park returns for the first time since losing a unanimous decision to Ikram Aliskerov in October 2025. He had won decisions against Brad Tavares and Ismail Naurdiev in his two prior appearances. The South Korean middleweight enters his 14th UFC bout with nine wins in the promotion."
-        }
-      ]
-    },
-    {
-      "title": "Anvarbek Daniyalbekov vs. Robert Bryczek",
-      "items": [
-        {
-          "fight_news": "Daniyalbekov makes his UFC debut at 14–1 on a three-fight winning streak. Twelve of his 14 wins have come by knockout, and this is his fourth appearance of 2026 after fights in January, May and August. He weighed 186 pounds."
-        },
-        {
-          "fight_news": "Bryczek stopped Brad Tavares in the third round in September 2025 for his first UFC victory. He has since dropped unanimous decisions to Cam Rowston and Rodolfo Vieira, leaving him 1–3 in the promotion. The bout with Daniyalbekov is his third of 2026."
-        }
-      ]
-    }
+    {"title":"Charles Oliveira vs. Diego Lopes","items":[{"fight_news":"Charles Oliveira defends the BMF title in the final UFC event of 2026. The former lightweight champion won the belt with a five-round decision over Max Holloway at UFC 326."},{"fight_news":"Diego Lopes moves up from featherweight for the biggest UFC assignment of his career. Recent stoppage wins over Steve Garcia and Jean Silva made this all-Brazilian headliner possible."}]},
+    {"title":"Alex Pereira vs. Sergei Pavlovich","items":[{"fight_news":"Alex Pereira returns for his second heavyweight fight against Sergei Pavlovich, pairing two high-profile knockout threats in the co-main event."},{"fight_news":"Pavlovich is listed No. 3 at heavyweight, while Pereira brings championship experience from two lighter divisions into a major new weight-class test."}]},
+    {"title":"Brandon Moreno vs. Charles Johnson","items":[{"fight_news":"Former flyweight champion Brandon Moreno meets Charles Johnson in a ranked 125-pound matchup. The UFC listing places Moreno at No. 8 and Johnson at No. 14."},{"fight_news":"Moreno’s title-fight résumé and Johnson’s route to a top-15 opportunity give this three-round bout clear flyweight stakes."}]},
+    {"title":"King Green vs. Jared Gordon","items":[{"fight_news":"King Green and Jared Gordon renew a rivalry at a 165-pound catchweight. Their first meeting ended without a winner, leaving an unresolved rematch."},{"fight_news":"The late-added fight gives two longtime UFC lightweights a prominent opportunity on the promotion’s closing numbered event."}]},
+    {"title":"Damian Pinas vs. Christopher Ewert","items":[{"fight_news":"Damian Pinas faces UFC newcomer Christopher Ewert at light heavyweight after an opponent change reshaped his original booking."},{"fight_news":"Ewert steps into a difficult promotional debut on a numbered card, while Pinas gets a new opponent with limited time to prepare."}]},
+    {"title":"Kyler Phillips vs. Ethyn Ewing","items":[{"fight_news":"Kyler Phillips meets Ethyn Ewing in a bantamweight matchup on the main-card portion of UFC 335."},{"fight_news":"Phillips is an established UFC name at 135 pounds, while Ewing gets a high-visibility chance against a fast, layered opponent."}]},
+    {"title":"Chase Hooper vs. Chris Padilla","items":[{"fight_news":"Chase Hooper and Chris Padilla meet at lightweight, matching a submission-minded finisher with a rugged opponent in a crowded division."},{"fight_news":"The matchup keeps Hooper’s move to 155 pounds in focus, with Padilla providing a meaningful test of his development."}]},
+    {"title":"Chris Gutierrez vs. Cody Haddon","items":[{"fight_news":"Chris Gutierrez takes on Cody Haddon at bantamweight. Gutierrez brings substantial UFC experience into a fight with a newer divisional face."},{"fight_news":"A standout showing matters at 135 pounds, where a strong performance can quickly create a more consequential next booking."}]},
+    {"title":"Quentin Pasley vs. Junior Tafa","items":[{"fight_news":"Quentin Pasley and Junior Tafa meet at light heavyweight on a major Las Vegas card."},{"fight_news":"The bout gives both athletes an opportunity to make a broader impression at 205 pounds rather than appearing on a smaller event."}]},
+    {"title":"Jacqueline Cavalcanti vs. Michelle Montague","items":[{"fight_news":"No. 9 Jacqueline Cavalcanti faces No. 11 Michelle Montague in a women’s bantamweight bout, one of the card’s clearest ranking clashes."},{"fight_news":"Portugal’s Cavalcanti and New Zealand’s Montague bring an international matchup to a division where a win can improve the next opponent."}]},
+    {"title":"Roque Conceicao vs. Nilson Rojas","items":[{"fight_news":"Roque Conceicao meets Nilson Rojas at flyweight in a Brazil-versus-Peru matchup on the early part of the card."},{"fight_news":"Conceicao is favored on the UFC event listing, but either flyweight can gain useful momentum with a strong showing."}]},
+    {"title":"Malcolm Wellmaker vs. John Yannis","items":[{"fight_news":"Malcolm Wellmaker faces John Yannis at featherweight in a late addition to UFC 335. Both Americans land on the year’s closing numbered card."},{"fight_news":"The matchup gives Wellmaker a chance to stay active and Yannis a high-visibility opportunity early in his UFC run."}]},
+    {"title":"Angela Hill vs. Shanelle Dyer","items":[{"fight_news":"Veteran Angela Hill meets Shanelle Dyer at women’s strawweight. Hill’s long UFC tenure makes this an experience-versus-upward-mobility pairing."},{"fight_news":"Dyer gets a durable, recognizable opponent on a high-profile card and a chance to show where she belongs against deep UFC experience."}]}
   ]
 }
