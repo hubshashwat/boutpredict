@@ -1,23 +1,9 @@
 {
   "feed_version": 1,
-  "event": "UFC 335: Oliveira vs. Lopes",
-  "event_date": "December 12, 2026",
-  "venue": "T-Mobile Arena, Las Vegas, Nevada",
+  "event": "",
+  "event_date": "",
+  "venue": "",
   "tier": "free",
   "spotlight_image": "/images/hero-fight.jpg",
-  "bouts": [
-    {"title":"Charles Oliveira vs. Diego Lopes","items":[{"fight_news":"Charles Oliveira defends the BMF title in the final UFC event of 2026. The former lightweight champion won the belt with a five-round decision over Max Holloway at UFC 326."},{"fight_news":"Diego Lopes moves up from featherweight for the biggest UFC assignment of his career. Recent stoppage wins over Steve Garcia and Jean Silva made this all-Brazilian headliner possible."}]},
-    {"title":"Alex Pereira vs. Sergei Pavlovich","items":[{"fight_news":"Alex Pereira returns for his second heavyweight fight against Sergei Pavlovich, pairing two high-profile knockout threats in the co-main event."},{"fight_news":"Pavlovich is listed No. 3 at heavyweight, while Pereira brings championship experience from two lighter divisions into a major new weight-class test."}]},
-    {"title":"Brandon Moreno vs. Charles Johnson","items":[{"fight_news":"Former flyweight champion Brandon Moreno meets Charles Johnson in a ranked 125-pound matchup. The UFC listing places Moreno at No. 8 and Johnson at No. 14."},{"fight_news":"Moreno’s title-fight résumé and Johnson’s route to a top-15 opportunity give this three-round bout clear flyweight stakes."}]},
-    {"title":"King Green vs. Jared Gordon","items":[{"fight_news":"King Green and Jared Gordon renew a rivalry at a 165-pound catchweight. Their first meeting ended without a winner, leaving an unresolved rematch."},{"fight_news":"The late-added fight gives two longtime UFC lightweights a prominent opportunity on the promotion’s closing numbered event."}]},
-    {"title":"Damian Pinas vs. Christopher Ewert","items":[{"fight_news":"Damian Pinas faces UFC newcomer Christopher Ewert at light heavyweight after an opponent change reshaped his original booking."},{"fight_news":"Ewert steps into a difficult promotional debut on a numbered card, while Pinas gets a new opponent with limited time to prepare."}]},
-    {"title":"Kyler Phillips vs. Ethyn Ewing","items":[{"fight_news":"Kyler Phillips meets Ethyn Ewing in a bantamweight matchup on the main-card portion of UFC 335."},{"fight_news":"Phillips is an established UFC name at 135 pounds, while Ewing gets a high-visibility chance against a fast, layered opponent."}]},
-    {"title":"Chase Hooper vs. Chris Padilla","items":[{"fight_news":"Chase Hooper and Chris Padilla meet at lightweight, matching a submission-minded finisher with a rugged opponent in a crowded division."},{"fight_news":"The matchup keeps Hooper’s move to 155 pounds in focus, with Padilla providing a meaningful test of his development."}]},
-    {"title":"Chris Gutierrez vs. Cody Haddon","items":[{"fight_news":"Chris Gutierrez takes on Cody Haddon at bantamweight. Gutierrez brings substantial UFC experience into a fight with a newer divisional face."},{"fight_news":"A standout showing matters at 135 pounds, where a strong performance can quickly create a more consequential next booking."}]},
-    {"title":"Quentin Pasley vs. Junior Tafa","items":[{"fight_news":"Quentin Pasley and Junior Tafa meet at light heavyweight on a major Las Vegas card."},{"fight_news":"The bout gives both athletes an opportunity to make a broader impression at 205 pounds rather than appearing on a smaller event."}]},
-    {"title":"Jacqueline Cavalcanti vs. Michelle Montague","items":[{"fight_news":"No. 9 Jacqueline Cavalcanti faces No. 11 Michelle Montague in a women’s bantamweight bout, one of the card’s clearest ranking clashes."},{"fight_news":"Portugal’s Cavalcanti and New Zealand’s Montague bring an international matchup to a division where a win can improve the next opponent."}]},
-    {"title":"Roque Conceicao vs. Nilson Rojas","items":[{"fight_news":"Roque Conceicao meets Nilson Rojas at flyweight in a Brazil-versus-Peru matchup on the early part of the card."},{"fight_news":"Conceicao is favored on the UFC event listing, but either flyweight can gain useful momentum with a strong showing."}]},
-    {"title":"Malcolm Wellmaker vs. John Yannis","items":[{"fight_news":"Malcolm Wellmaker faces John Yannis at featherweight in a late addition to UFC 335. Both Americans land on the year’s closing numbered card."},{"fight_news":"The matchup gives Wellmaker a chance to stay active and Yannis a high-visibility opportunity early in his UFC run."}]},
-    {"title":"Angela Hill vs. Shanelle Dyer","items":[{"fight_news":"Veteran Angela Hill meets Shanelle Dyer at women’s strawweight. Hill’s long UFC tenure makes this an experience-versus-upward-mobility pairing."},{"fight_news":"Dyer gets a durable, recognizable opponent on a high-profile card and a chance to show where she belongs against deep UFC experience."}]}
-  ]
+  "bouts": []
 }
